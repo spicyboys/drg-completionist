@@ -22,7 +22,7 @@ export default function ProgressFooter({
   const { allMinersJson: miners } = useStaticQuery<Queries.ProgressFooterQuery>(
     graphql`
       query ProgressFooter {
-        allMinersJson {
+        allMinersJson(sort: [{name: ASC}]) {
           nodes {
             color
           }
