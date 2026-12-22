@@ -108,6 +108,23 @@
         ]
       },
       "description": "With a few adjustments to the firing mechanism and the string, you can load a volley of three bolts into the chamber. The bolts do a tad less damage, but are packed compactly enough for you to carry more of them. The modification and size of the rounds make reloading slower, and the bolts are ruined after firing them, making them unretrievable. This does not affect special bolts."
+    },
+    {
+      "name": "Quickdraw Quiver",
+      "saveId": "B3803023-48288327-EFD1B1AA-9910CC8A",
+      "icon": "../icons/overclocks/fire-rate.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 7050,
+        "umanite": 125,
+        "enorPearl": 65,
+        "bismor": 105
+      },
+      "effects": {
+        "buffs": ["-0.8s Normal Arrow Reload Time", "x1.75 Max Ammo"],
+        "nerfs": ["x0.34 Special Ammo", "x2 Bolt Switching Time"]
+      },
+      "description": "More bolts and much quicker reload. The modified drawstring results in a slight damage reduction. Comes at the cost of fewer special bolts and a longer time to switch between bolts."
     }
   ],
   "frameworks": [

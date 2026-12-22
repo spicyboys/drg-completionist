@@ -89,6 +89,29 @@
       "description": "Holding down the trigger after the line leaves the gun activates a remote connection which, on the release of the trigger, causes the line to change direction and move back towards the gun."
     },
     {
+      "name": "Velocity Rounds",
+      "saveId": "B0C5A878-C11145E9-838B6F9A-0B8DA33D",
+      "icon": "../icons/overclocks/ammo.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 7300,
+        "umanite": 120,
+        "bismor": 75,
+        "magnite": 95
+      },
+      "effects": {
+        "buffs": [
+          "x1.4 Projectile Velocity",
+          "x1.05 Damage",
+          "+500 Beam DPS per second",
+          "x1.3 Max Ammo",
+          "x1.67 Magazine Size"
+        ],
+        "nerfs": ["x0.25 Damage to Armor"]
+      },
+      "description": "A bypassed safety on the launcher means faster projectiles for less power! Hit targets faster and from further away. The increased projectile speed means less overall damage at first, but projectiles grow more powerful the further they travel. Effective ammo and magazine capacity is also increased."
+    },
+    {
       "name": "Inferno",
       "saveId": "F812D98E-44847B26-86DAEE82-A5514460",
       "icon": "../icons/overclocks/heat.png",

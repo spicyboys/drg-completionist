@@ -38,6 +38,23 @@
       "description": "Meticulous sealing lets you get a bit more power out of each round, and the attention to detail improves how easily the magazine slots in."
     },
     {
+      "name": "Magnetic Barrel Alignment",
+      "saveId": "43BD20C0-41847FB0-9B0F498D-EECA9F11",
+      "icon": "../icons/overclocks/recoil.png",
+      "type": "CLEAN",
+      "price": {
+        "credits": 8450,
+        "magnite": 130,
+        "enorPearl": 75,
+        "jadiz": 95
+      },
+      "effects": {
+        "buffs": ["x0.5 Recoil", "+4 Rate of Fire"],
+        "nerfs": []
+      },
+      "description": "Electromagnetically aligning and accelerating bullets helps reduce recoil and improves fire rate."
+    },
+    {
       "name": "Compact Mags",
       "saveId": "C9D4F32F-4530592D-A29F0092-C6FF9BE3",
       "icon": "../icons/overclocks/ammo.png",
@@ -171,7 +188,7 @@
     },
     {
       "framework": "Infected",
-      "saveId": "EAAC5B86-482A8490-9B853B98-E71336D6"
+      "saveId": "A7A82E2E-47AE169E-922239BF-861C371E"
     },
     {
       "framework": "NEO-TEKYA",

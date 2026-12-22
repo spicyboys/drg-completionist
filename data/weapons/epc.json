@@ -111,6 +111,30 @@
         "nerfs": ["-15 Charged Shot Damage", "-15 Area Damage"]
       },
       "description": "By changing how the plasma is layered within the charged projectile, a slow and persistent discharge can be achieved upon impact. However, this does reduce the instant damage done."
+    },
+    {
+      "name": "Field Magnifier",
+      "saveId": "DB319B65-4D359B5C-9F941686-26402C77",
+      "icon": "../icons/overclocks/area.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 7600,
+        "croppa": 140,
+        "bismor": 65,
+        "umanite": 95
+      },
+      "effects": {
+        "buffs": [
+          "Shots grow in size and damage over time",
+          "+5 Splash Damage for normal shots"
+        ],
+        "nerfs": [
+          "x0.8 Initial Damage",
+          "x0.5 Projectile Velocity",
+          "x0.25 Rate of Fire"
+        ]
+      },
+      "description": "A tweaked fusion reaction results in a constantly growing plasma bolt that sustainably feeds power into an expanding containment field, resulting in a bigger, more damaging bolt the longer it travels."
     }
   ],
   "frameworks": [

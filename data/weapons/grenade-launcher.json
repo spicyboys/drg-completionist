@@ -72,6 +72,27 @@
       "description": "Use explosions to launch yourself and your teammates into the air. Increases max ammo and reduces reload time at the cost of raw damage."
     },
     {
+      "name": "Manual Detonator",
+      "saveId": "4170621B-41E1BA37-E9922898-99A17F94",
+      "icon": "../icons/overclocks/slowdown.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 8450,
+        "croppa": 140,
+        "bismor": 65,
+        "jadiz": 100
+      },
+      "effects": {
+        "buffs": [
+          "+Manual Detonator",
+          "+70 Area Damage and +0.65m Damage Radius for every 1s after launch (maximum: 2s)",
+          "+0.5m Damage Radius"
+        ],
+        "nerfs": ["x0.7 Projectile Velocity"]
+      },
+      "description": "Holding down the trigger after firing causes grenades to stick to enemies and send them fleeing in panic. The longer the trigger is held, the bigger the blast. Release to detonate."
+    },
+    {
       "name": "Fat Boy",
       "saveId": "4343D287-45FCD388-1D354E88-7C0FE7CB",
       "icon": "../icons/overclocks/area-damage.png",
@@ -104,6 +125,48 @@
         "nerfs": ["-70% Radius", "-2 Max Ammo"]
       },
       "description": "New super-high velocity projectiles trade explosive range for raw damage in a tight area. The increased weight of the rounds also limits how many you can carry."
+    },
+    {
+      "name": "Smart Cluster",
+      "saveId": "91D8FE49-4340D8D3-11B7A7AF-54C5A294",
+      "icon": "../icons/overclocks/multi-target.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 7950,
+        "magnite": 125,
+        "bismor": 65,
+        "croppa": 100
+      },
+      "effects": {
+        "buffs": ["Splits into 7 target-seeking grenades"],
+        "nerfs": [
+          "x0.3 Direct Damage",
+          "x0.8 Area Damage",
+          "x0.8 Damage Radius",
+          "-2 Max Ammo",
+          "x0.7 Projectile Velocity"
+        ]
+      },
+      "description": "Projectiles separate mid-flight into a cluster of smaller charges that seek out nearby targets. The modified grenades are rather cumbersome, decreasing projectile velocity and the amount you can carry."
+    },
+    {
+      "name": "Supercell Payload",
+      "saveId": "4A2B58DF-41048981-BEEF83B9-F067792F",
+      "icon": "../icons/overclocks/electricity.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 7950,
+        "umanite": 125,
+        "enorPearl": 65,
+        "bismor": 100
+      },
+      "effects": {
+        "buffs": [
+          "Electric Field with 84% of the area damage per second for 5s"
+        ],
+        "nerfs": ["No Explosion Damage"]
+      },
+      "description": "Replace explosives with deadly EM field emitters. Projectiles won't blow up, but they instead leave a lingering electric hazard."
     }
   ],
   "frameworks": [

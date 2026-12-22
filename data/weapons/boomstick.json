@@ -109,6 +109,45 @@
         "nerfs": ["-10 Max Ammo", "+0.5s Reload Time"]
       },
       "description": "These large shells pack a lot more charge for a big increase in damage, but they also take up more space so total ammo is limited."
+    },
+    {
+      "name": "Shockwave Amplifier",
+      "saveId": "02E255C9-4D80D92F-9CA9318A-2D89178E",
+      "icon": "../icons/overclocks/area.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 8650,
+        "croppa": 125,
+        "bismor": 75,
+        "umanite": 90
+      },
+      "effects": {
+        "buffs": [
+          "Fires one big projectile",
+          "Projectile explodes 10m away",
+          "+90 Blast Wave Damage",
+          "-0.6s Reload Time"
+        ],
+        "nerfs": ["x0.6 Max Ammo", "No longer shoots pellets"]
+      },
+      "description": "High-pressure cartridges fire an explosive shockwave projectile in place of pellets. The overpacked shells are bulky, so you carry fewer, but they slide in fast for quicker reloads. Effective range is limited."
+    },
+    {
+      "name": "Shell Shocker",
+      "saveId": "264C3FB8-4A559707-ADFEDAB8-5E159E6E",
+      "icon": "../icons/overclocks/electricity.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 8000,
+        "bismor": 135,
+        "magnite": 75,
+        "croppa": 105
+      },
+      "effects": {
+        "buffs": ["Pellets stop 5m away and create an electric AoE for 5s"],
+        "nerfs": ["-3 Pellets", "x2.5 Spread"]
+      },
+      "description": "Each shell comes packed with powerful EM-field emitters, releasing powerful shocks within a wide area in front of you. The charged pellets are a bit unstable, dealing less damage and spreading much wider with each shot."
     }
   ],
   "frameworks": [

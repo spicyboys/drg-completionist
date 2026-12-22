@@ -55,6 +55,26 @@
       "description": "Custom magazine that can fit a lot more ammo, but it's a bit unwieldy and takes longer to reload. "
     },
     {
+      "name": "Elemental Primer",
+      "saveId": "DB648C37-454675C2-0BB89ABB-1258FAAC",
+      "icon": "../icons/overclocks/special.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 7300,
+        "jadiz": 120,
+        "bismor": 75,
+        "umanite": 100
+      },
+      "effects": {
+        "buffs": [
+          "Applies temporary buff to all elemental damage on hit",
+          "Applies temporary burn and freeze threshold debuff on hit"
+        ],
+        "nerfs": ["-4 Damage", "-48 Max Ammo"]
+      },
+      "description": "Specialized bullets embed electro-thermal conductors and chemical catalysts in the target, temporarily increasing vulnerability to elemental damage effects and increasing sensitivity to temperature changes. These bullets inflict less direct damage, and take up more space in your inventory, however."
+    },
+    {
       "name": "Automatic Fire",
       "saveId": "17E8A828-46730AE5-8B413E96-18FE8DA0",
       "icon": "../icons/overclocks/fire-rate.png",
@@ -104,6 +124,23 @@
         "nerfs": ["-4 Magazine Size", "-25% Rate of Fire"]
       },
       "description": "Part-bullet, part-syringe: these rounds are very effective at stunning most enemies."
+    },
+    {
+      "name": "Neurotoxin Minelets",
+      "saveId": "B1D9C314-49DEE47A-3A5655A5-818DCB64",
+      "icon": "../icons/overclocks/neuro.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 8650,
+        "magnite": 130,
+        "jadiz": 70,
+        "croppa": 95
+      },
+      "effects": {
+        "buffs": ["+Neurotoxin Minelets"],
+        "nerfs": ["x0.5 Damage", "x0.5 Rate of Fire"]
+      },
+      "description": "After impacting terrain, these bullets convert into proximity-triggered minelets that release a cloud of deadly neurotoxin. The minelets have a short lifetime, and the bullets themselves do less direct damage and fire slower."
     }
   ],
   "frameworks": [
