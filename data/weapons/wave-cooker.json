@@ -76,6 +76,26 @@
       "description": "A bit on the larger side, but with a few modifications to the weapon you can now use the most powerful power source R&D could smuggle back from the black market. The extra energy boosts rate of fire and total ammo at the cost of a lower cooldown and longer unjam duration."
     },
     {
+      "name": "Sinusoidal Amplifier",
+      "saveId": "3521C773-45114A7C-4476DE95-431B9411",
+      "icon": "../icons/overclocks/special.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 8900,
+        "enorPearl": 120,
+        "croppa": 70,
+        "bismor": 100
+      },
+      "effects": {
+        "buffs": [
+          "Damage oscillates between -3 and +9 over 6.3s",
+          "+1.5/s Cooling Rate"
+        ],
+        "nerfs": []
+      },
+      "description": "Applying spin to a variable-density shield around the magnetron results in a beam that can output much more damage at the cost of following a sinusoidal curve that dips lower than base output. Time your microwave bursts to get the most bang for your buck!"
+    },
+    {
       "name": "Blistering Necrosis",
       "saveId": "32886448-4DE011AA-8A2E9FAE-8DAD89DF",
       "icon": "../icons/overclocks/weakspot.png",
@@ -108,6 +128,25 @@
         "nerfs": ["-1 Beam Damage", "-50 Magazine Size", "-50 Shot Width"]
       },
       "description": "Installing a lens of uranium glass cranks the radioactivity of your microwaves to 11. Hit targets have a chance to be contaminated with radiation, suffering damage and emitting harmful radioactive waves to nearby enemies. The small size of the lens reduces microwave impact radius and damage, while the amount of power required reduces total ammo."
+    },
+    {
+      "name": "Brain Wave Scrambler",
+      "saveId": "218B47C6-485F7225-3E627DAC-52DBBE86",
+      "icon": "../icons/overclocks/confusion.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 8550,
+        "croppa": 140,
+        "magnite": 70,
+        "bismor": 95
+      },
+      "effects": {
+        "buffs": [
+          "6% chance to mind control Glyphid Grunts for 10s for each hit"
+        ],
+        "nerfs": ["x0.7 Damage", "x0.55 Damage against Glyphid Grunts"]
+      },
+      "description": "Recalibrated microwaves hijack the minds of Glyphid grunts, briefly turning them against their own kind. Less power goes into cooking, though."
     }
   ],
   "frameworks": [

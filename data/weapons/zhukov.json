@@ -38,6 +38,40 @@
       "description": "Fit more of these custom rounds in each magazine, but at small reduction in the rate of fire."
     },
     {
+      "name": "Berzerkovs",
+      "saveId": "4004743E-444B5FFD-CA7512AC-E0E1BAD4",
+      "icon": "../icons/overclocks/fear.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 7800,
+        "bismor": 120,
+        "magnite": 60,
+        "jadiz": 95
+      },
+      "effects": {
+        "buffs": ["Cause fear on emptying a clip", "+2 Damage"],
+        "nerfs": ["x2 Base Spread"]
+      },
+      "description": "Cause an AOE of fear on emptying a clip"
+    },
+    {
+      "name": "Tactical Mobility",
+      "saveId": "3901E01E-42E74C2B-EA9A9297-A58C882C",
+      "icon": "../icons/overclocks/movement-speed.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 8500,
+        "enorPearl": 120,
+        "croppa": 70,
+        "jadiz": 100
+      },
+      "effects": {
+        "buffs": ["x1.5 Movement Speed while Firing", "x0.5 Horizontal Spread"],
+        "nerfs": ["-2 Rate of Fire"]
+      },
+      "description": "Advanced stabilisers help you move faster while firing and also reduces horizontal spread. The extra modifications come at the cost of an overall reduced rate of fire."
+    },
+    {
       "name": "Cryo Minelets",
       "saveId": "278DCD43-4AAAEAEA-3EC46D8E-0CA13804",
       "icon": "../icons/overclocks/cold.png",
@@ -91,6 +125,23 @@
         ]
       },
       "description": "Specially hardened bullets combined with rerouting escaping gasses back into the chamber greatly increases the raw damage of the weapon, but makes it more difficult to control and removes any bonus to weakpoint hits."
+    },
+    {
+      "name": "High Caliber Rounds",
+      "saveId": "5BBAE7FB-406DF2EC-3C7304B9-64E3DA44",
+      "icon": "../icons/overclocks/aim.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 7050,
+        "bismor": 120,
+        "enorPearl": 80,
+        "magnite": 90
+      },
+      "effects": {
+        "buffs": ["+6 Damage", "x1.5 Weakpoint Damage", "x0.25 Base Spread"],
+        "nerfs": ["x0.5 Rate of Fire", "-250 Ammo", "-20 Clip Size"]
+      },
+      "description": "Fully refurbished firing chambers and barrels as well as bigger bullets result in an overall damage increase and much higher accuracy. The modifications greatly impacts rate of fire, total ammo, and clip size."
     }
   ],
   "frameworks": [

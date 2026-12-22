@@ -75,6 +75,23 @@
       "description": "R&D are proud of this one. A bullet that uses the traction from impacting with terrain to generate energy, making it travel further and do more damage. The extra energy required to fire The Mole comes with the cost of charge speed."
     },
     {
+      "name": "Trick Shot",
+      "saveId": "F56F0E15-47D38A3A-8792908D-EBC5B344",
+      "icon": "../icons/overclocks/ricochet.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 8300,
+        "jadiz": 120,
+        "umanite": 70,
+        "magnite": 105
+      },
+      "effects": {
+        "buffs": ["Ricochet shots", "x1.5 Charge Rate"],
+        "nerfs": ["No terrain penetration", "x0.5 Trail Duration"]
+      },
+      "description": "A lighter, more elastic alloy increases charge speed and causes shots to ricochet off surfaces. Shots deflect by small angles on enemy hits, leading to more flexible, curved trajectories. The lighter alloy is incapable of penetrating terrain, and leaves a shorter damage trail."
+    },
+    {
       "name": "Hellfire",
       "saveId": "0AA9DE80-4617F3D5-F48F1395-6AA9327A",
       "icon": "../icons/overclocks/heat.png",
@@ -110,6 +127,23 @@
         "nerfs": ["+0.5s Reload Speed", "-30% Charge Speed", "Stronger Recoil"]
       },
       "description": "Prototype chamber tech that allows the weapon to fire off residual energy up to two times in quick succession after shooting, at half the cost and damage of a normal shot. The extra shots don't penetrate and the heavy modification takes a toll on the energy flow, reducing charge rate and reload speed."
+    },
+    {
+      "name": "Delayed Discharge",
+      "saveId": "B51E8426-4B283A82-A37DBF81-D7082779",
+      "icon": "../icons/overclocks/electricity.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 7900,
+        "enorPearl": 125,
+        "jadiz": 70,
+        "magnite": 110
+      },
+      "effects": {
+        "buffs": ["190 Damage Lightning Burst (after trail expires)"],
+        "nerfs": ["-3s Trail Duration", "-240 Ammo"]
+      },
+      "description": "R&D spent hours fitting your projectiles with platinum wiring, ionizing the residual trail to create a delayed electrical discharge."
     }
   ],
   "frameworks": [

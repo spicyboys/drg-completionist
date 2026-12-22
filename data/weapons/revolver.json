@@ -21,6 +21,28 @@
       "description": "Any shot that hits a weakspot has a chance to ricochet into a nearby enemy."
     },
     {
+      "name": "Stopping Power",
+      "saveId": "20A30EEE-4163BEE9-811A4AA0-03B8BBA9",
+      "icon": "../icons/overclocks/stun.png",
+      "type": "CLEAN",
+      "price": {
+        "credits": 8300,
+        "enorPearl": 120,
+        "croppa": 65,
+        "magnite": 105
+      },
+      "effects": {
+        "buffs": [
+          "+50% Stun Chance",
+          "+1.5s Stun Duration",
+          "Stun-immune targets are slowed 50% for 2s",
+          "+30% Damage to stunned targets"
+        ],
+        "nerfs": []
+      },
+      "description": "A few tweaks to the gunpowder ensure your bullets stun most enemies and slow the rest. Stuns last longer, and stunned bugs take extra damage from your shots."
+    },
+    {
       "name": "Homebrew Powder",
       "saveId": "F99369CD-497CE238-3B2969AC-F0A842F9",
       "icon": "../icons/overclocks/chance.png",
@@ -110,6 +132,23 @@
         "nerfs": ["-20 Damage"]
       },
       "description": "Smaller, bouncy bullets ricochet off hard surfaces, hitting nearby enemies like magic! Overall, the damage of the weapon is reduced, but you can carry a few more rounds due to their compact size."
+    },
+    {
+      "name": "Dismantler Rounds",
+      "saveId": "E48E96F2-490C0DB2-B0849EBD-3624332F",
+      "icon": "../icons/overclocks/armor-break.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 8250,
+        "enorPearl": 125,
+        "umanite": 70,
+        "croppa": 110
+      },
+      "effects": {
+        "buffs": ["Armor impacts cause explosions on break or after 3s"],
+        "nerfs": ["x0.75 Damage", "x0.5 Rate of Fire"]
+      },
+      "description": "Special anti-armor projectiles embed a high-powered vibrational payload in any type of armor struck. The payload inflicts continuous damage to the armor over time, building up kinetic energy and detonating after a few seconds or once the armor breaks. The specialized bullet casings drastically reduce fire rate and the bullets themselves deal less damage."
     }
   ],
   "frameworks": [

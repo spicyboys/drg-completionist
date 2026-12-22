@@ -80,6 +80,30 @@
       "description": "A mixture of high energy and atomic frequency tuning lets you temporarily turn dirt and rock into magma, damaging and potentially igniting any enemy that walks across it."
     },
     {
+      "name": "Prismatic Lens",
+      "saveId": "7A7CA9CD-4E209577-E7E1D991-88C843E9",
+      "icon": "../icons/overclocks/multi-target.png",
+      "type": "BALANCED",
+      "price": {
+        "credits": 8950,
+        "umanite": 125,
+        "enorPearl": 70,
+        "magnite": 100
+      },
+      "effects": {
+        "buffs": [
+          "Fire 8 beams in a spread pattern",
+          "Up to 5 beams lock to targets within crosshair"
+        ],
+        "nerfs": [
+          "x0.4 Direct Damage",
+          "x0.3 Area Damage",
+          "x0.5 Damage Radius"
+        ]
+      },
+      "description": "A prismatic lens refracts the energy beam into a scattered array of smaller beams. Lower individual damage output, but covers a much greater area."
+    },
+    {
       "name": "Overdrive Booster",
       "saveId": "BA187A18-4CD28352-F4375A90-A03B12FB",
       "icon": "../icons/overclocks/damage.png",
@@ -116,6 +140,32 @@
         "nerfs": ["-50 Total Capacity", "+0.8s Recharge Time"]
       },
       "description": "The beam has been finely tuned to violently react with plascrete platforms, significantly increasing AoE damage and range. If the beam is held long enough the reaction becomes unstable, causing a powerful explosion damaging everything in a wide area. The tweaks reduce total capacity and come with a limited charge rate to avoid frying the circuits."
+    },
+    {
+      "name": "Shield Transfer Module",
+      "saveId": "DF1261C8-4D106391-A0297B9D-1ED737FA",
+      "icon": "../icons/overclocks/special.png",
+      "type": "UNSTABLE",
+      "price": {
+        "credits": 8650,
+        "jadiz": 140,
+        "croppa": 75,
+        "bismor": 100
+      },
+      "effects": {
+        "buffs": [
+          "Restore shields to targeted dwarves",
+          "Shooting dwarves and turrets radiates AoE in a larger area",
+          "Beam locks on to dwarfs and turrets",
+          "x1.9 Direct Damage",
+          "x1.2 Area Damage"
+        ],
+        "nerfs": [
+          "No heating and fire damage",
+          "No Area Damage on regular hits"
+        ]
+      },
+      "description": "A few electrical impulses \"trick\" the Heartstone shard into treating dwarves and turrets as allies. The beam restores missing shields to fellow dwarves. Turrets and fully shielded dwarves radiate the beam's area of effect in a much larger area. The modification removes the beam's heating effect and disables its area of effect under normal circumstances."
     }
   ],
   "frameworks": [
