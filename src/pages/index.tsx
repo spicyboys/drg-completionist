@@ -27,7 +27,7 @@ export const Head: HeadFC = () => <title>Overview</title>;
 
 export const query = graphql`
   query IndexPage {
-    allMinersJson {
+    allMinersJson(sort: [{name: ASC}]) {
       nodes {
         name
         ...OverviewSectionMiner

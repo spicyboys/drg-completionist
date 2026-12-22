@@ -36,7 +36,7 @@ export default function Layout({
   const { allMinersJson: miners } = useStaticQuery<Queries.PageLayoutQuery>(
     graphql`
       query PageLayout {
-        allMinersJson {
+        allMinersJson(sort: [{name: ASC}]) {
           nodes {
             name
             icon {
